@@ -601,8 +601,8 @@
           "name": "MCP SAP GUI (Scripting API)",
           "addedAt": "2026-03-28",
           "repo": "kts982/mcp-sap-gui",
-          "purpose": "Full SAP GUI for Windows automation via Scripting API — 52 MCP tools for screen discovery, navigation, field I/O, table and tree operations, and screenshot capture.",
-          "notes": "Read-only by default with MCP tool annotations, transaction allowlist for safe automation, COM retry for transient errors."
+          "purpose": "Lets an AI agent work in SAP GUI for Windows through the Scripting API: screen discovery, navigation, field input, tables, trees and screenshots.",
+          "notes": "Saves wait for the user's confirmation; a transaction policy, a read-only mode and profiles limit what the agent may do; an audit log can record every call. Needs Windows and SAP GUI Scripting enabled."
         },
         {
           "type": "Community SAP",
