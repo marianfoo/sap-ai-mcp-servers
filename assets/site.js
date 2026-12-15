@@ -263,7 +263,7 @@ function normalizeEntry(entry, category, categoryId, packageTypes, metadata) {
   const languageFilters = resolveLanguageFilters(repoMeta, primaryLanguage);
 
   return {
-    id: `${categoryId}:${entry.repo || entry.url || entry.name}`,
+    id: `${categoryId}:${entry.repo ? linkLabel : entry.url || entry.name}`,
     name: entry.name,
     type: entry.type || 'Community SAP',
     packageTypes,

@@ -6,6 +6,20 @@ Dates use the commit date from `git log` on `data/catalog.json`.
 
 ## 2026-12-15
 
+- [`marianfoo/sap-mcp-servers/packages/notes`](https://github.com/marianfoo/sap-mcp-servers/tree/main/packages/notes) — Move the SAP Notes entry to its maintained package in the SAP MCP Servers repository.
+- [`marianfoo/sap-mcp-servers/packages/api-hub`](https://github.com/marianfoo/sap-mcp-servers/tree/main/packages/api-hub) — Search SAP Business Accelerator Hub for APIs, retrieve specifications and explore integration packages.
+- [`marianfoo/sap-mcp-servers/packages/roadmap`](https://github.com/marianfoo/sap-mcp-servers/tree/main/packages/roadmap) — Find planned SAP features by product and time period and export the results as Markdown.
+- [`SAP-samples/hana-developer-cli-tool-example/mcp-server`](https://github.com/SAP-samples/hana-developer-cli-tool-example/tree/main/mcp-server) — Inspect SAP HANA schemas, run queries and import or export data through the HANA CLI.
+- [`SAP-samples/sap-devs-cli/docs/mcp-server.md`](https://github.com/SAP-samples/sap-devs-cli/blob/main/docs/mcp-server.md) — Search SAP tutorials and learning journeys, check local development tools and inspect Cloud Foundry and BTP targets.
+- [`DidroAI/cloud-alm-mcp-server/skills`](https://github.com/DidroAI/cloud-alm-mcp-server/tree/main/skills) — Turn workshop notes into backlog items, triage defects and assess test readiness in SAP Cloud ALM.
+- [`cap-js/mcp`](https://github.com/cap-js/mcp) — Expose selected SAP Cloud Application Programming Model (CAP) services and actions as MCP tools.
+- [`SAP/aas-mcp-server`](https://github.com/SAP/aas-mcp-server) — Query industrial asset data and submodels from an Asset Administration Shell (AAS) backend.
+- [`SAP-samples/html5-applications-migration-skills-for-sap-btp`](https://github.com/SAP-samples/html5-applications-migration-skills-for-sap-btp) — Migrate HTML5 apps to the SAP BTP Application Frontend service, validate the result and clean up deployments.
+- [`SAP/ai-native-architecture-advisor`](https://github.com/SAP/ai-native-architecture-advisor) — Compare SAP architecture options for a business use case and generate a solution brief and visual report.
+- [`marcellourbani/vscode_abap_remote_fs/docs/mcp-server.md`](https://github.com/marcellourbani/vscode_abap_remote_fs/blob/master/docs/mcp-server.md) — Use the ABAP FS connection in VS Code to search and edit ABAP code, run unit tests and inspect dumps.
+- [`jfilak/mcp-sapcli`](https://github.com/jfilak/mcp-sapcli) — Read, write and activate ABAP source and run ABAP Unit and ATC checks through sapcli.
+- [`christianguenter2/sapgui-java-mcp`](https://github.com/christianguenter2/sapgui-java-mcp) — Inspect and operate SAP GUI for Java screens on Linux through a local scripting bridge.
+- [`ashafizullah/rpt-mcp`](https://github.com/ashafizullah/rpt-mcp) — Inspect and edit SAP Crystal Reports (.rpt) files, including formulas, parameters and report layouts.
 - [`DidroAI/sap-ui-mcp`](https://github.com/DidroAI/sap-ui-mcp) — Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server. Includes agent skills and a Claude plugin.
 - [`w1ccc/sap-data-mcp`](https://github.com/w1ccc/sap-data-mcp) — Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers.
 - [`DidroAI/cloud-alm-mcp-server`](https://github.com/DidroAI/cloud-alm-mcp-server) — Look up SAP Cloud ALM requirements, test cases and defects, and preview proposed changes for approval.

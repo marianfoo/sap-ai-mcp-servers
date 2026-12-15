@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T09:47:33.155Z",
+  "generatedAt": "2026-12-15T10:06:32.370Z",
   "sourceCatalog": "data/catalog.json",
-  "repoCount": 100,
+  "repoCount": 109,
   "tokenUsed": true,
   "repoMetadata": {
     "1nbuc/mcp-integration-suite": {
@@ -225,6 +225,24 @@
       },
       "htmlUrl": "https://github.com/arc-mcp/xsuaa-auth"
     },
+    "ashafizullah/rpt-mcp": {
+      "repo": "ashafizullah/rpt-mcp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 14,
+      "lastChange": "2026-12-01T01:23:59Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "MCP server for SAP Crystal Reports .rpt files: inspect and edit reports from AI assistants (Claude Code, Claude Desktop, Cursor)",
+      "primaryLanguage": "C#",
+      "languages": {
+        "C#": 270113,
+        "PowerShell": 3980
+      },
+      "htmlUrl": "https://github.com/ashafizullah/rpt-mcp"
+    },
     "aws-solutions-library-samples/guidance-for-deploying-sap-abap-accelerator-for-amazon-q-developer": {
       "repo": "aws-solutions-library-samples/guidance-for-deploying-sap-abap-accelerator-for-amazon-q-developer",
       "source": "api",
@@ -299,6 +317,24 @@
       },
       "htmlUrl": "https://github.com/buettnerjulian/abap-adt-mcp"
     },
+    "cap-js/mcp": {
+      "repo": "cap-js/mcp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 22,
+      "lastChange": "2026-12-15T10:02:40Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "CAP plugin to expose services over MCP for AI agent consumption.",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 299470,
+        "CAP CDS": 25354
+      },
+      "htmlUrl": "https://github.com/cap-js/mcp"
+    },
     "cap-js/mcp-server": {
       "repo": "cap-js/mcp-server",
       "source": "api",
@@ -352,6 +388,26 @@
         "TypeScript": 116436
       },
       "htmlUrl": "https://github.com/chandrashekhar-mahajan/abap-mcp-server"
+    },
+    "christianguenter2/sapgui-java-mcp": {
+      "repo": "christianguenter2/sapgui-java-mcp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 3,
+      "lastChange": "2026-11-30T15:59:13Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "SAP GUI for Java MCP Server",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 126352,
+        "TypeScript": 99060,
+        "Shell": 15867,
+        "Java": 6094
+      },
+      "htmlUrl": "https://github.com/christianguenter2/sapgui-java-mcp"
     },
     "ClementRingot/ADAM": {
       "repo": "ClementRingot/ADAM",
@@ -857,6 +913,24 @@
       },
       "htmlUrl": "https://github.com/jduncan8142/sap_gui_mcp"
     },
+    "jfilak/mcp-sapcli": {
+      "repo": "jfilak/mcp-sapcli",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 15,
+      "lastChange": "2026-10-12T08:21:57Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "MCP for sapcli",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 296121,
+        "Makefile": 483
+      },
+      "htmlUrl": "https://github.com/jfilak/mcp-sapcli"
+    },
     "jfilak/sapcli": {
       "repo": "jfilak/sapcli",
       "source": "api",
@@ -1150,26 +1224,6 @@
       },
       "htmlUrl": "https://github.com/marianfoo/mcp-sap-docs"
     },
-    "marianfoo/mcp-sap-notes": {
-      "repo": "marianfoo/mcp-sap-notes",
-      "source": "api",
-      "exists": true,
-      "fork": false,
-      "parent": null,
-      "stars": 58,
-      "lastChange": "2026-06-02T11:05:23Z",
-      "archived": true,
-      "license": "Apache-2.0",
-      "description": "MCP Server to search and retrieve SAP Notes",
-      "primaryLanguage": "TypeScript",
-      "languages": {
-        "TypeScript": 151501,
-        "JavaScript": 43005,
-        "Shell": 9720,
-        "Dockerfile": 941
-      },
-      "htmlUrl": "https://github.com/marianfoo/mcp-sap-notes"
-    },
     "marianfoo/sap-api-policy-skill": {
       "repo": "marianfoo/sap-api-policy-skill",
       "source": "api",
@@ -1186,6 +1240,26 @@
         "Python": 4935
       },
       "htmlUrl": "https://github.com/marianfoo/sap-api-policy-skill"
+    },
+    "marianfoo/sap-mcp-servers": {
+      "repo": "marianfoo/sap-mcp-servers",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 35,
+      "lastChange": "2026-12-14T03:34:29Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "Monorepo for SAP MCP servers (API Hub, Road Map Explorer, SAP Notes) and their shared SAP authentication module — npm workspaces.",
+      "primaryLanguage": "TypeScript",
+      "languages": {
+        "TypeScript": 424629,
+        "JavaScript": 178662,
+        "Shell": 9720,
+        "Dockerfile": 941
+      },
+      "htmlUrl": "https://github.com/marianfoo/sap-mcp-servers"
     },
     "mario-andreschak/mcp-abap-abap-adt-api": {
       "repo": "mario-andreschak/mcp-abap-abap-adt-api",
@@ -1481,6 +1555,48 @@
       },
       "htmlUrl": "https://github.com/SAP-archive/cap-agentic-engineered"
     },
+    "SAP-samples/hana-developer-cli-tool-example": {
+      "repo": "SAP-samples/hana-developer-cli-tool-example",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 117,
+      "lastChange": "2026-12-09T17:37:05Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "Learn how to build a developer-centric SAP HANA command line tool, particularly designed to be used when performing SAP HANA development in non-SAP tooling (for example from VS Code).",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 2485468,
+        "TypeScript": 495118,
+        "Vue": 381927,
+        "Dockerfile": 1213,
+        "HTML": 619,
+        "Shell": 365
+      },
+      "htmlUrl": "https://github.com/SAP-samples/hana-developer-cli-tool-example"
+    },
+    "SAP-samples/html5-applications-migration-skills-for-sap-btp": {
+      "repo": "SAP-samples/html5-applications-migration-skills-for-sap-btp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 2,
+      "lastChange": "2026-10-26T14:38:24Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "AI skills for migrating HTML5 Application to Application Frontend service",
+      "primaryLanguage": "JavaScript",
+      "languages": {
+        "JavaScript": 38963,
+        "HTML": 15958,
+        "CAP CDS": 5168,
+        "CSS": 2449
+      },
+      "htmlUrl": "https://github.com/SAP-samples/html5-applications-migration-skills-for-sap-btp"
+    },
     "SAP-samples/joule-a2a-agent-toolkit": {
       "repo": "SAP-samples/joule-a2a-agent-toolkit",
       "source": "api",
@@ -1499,6 +1615,30 @@
       },
       "htmlUrl": "https://github.com/SAP-archive/joule-a2a-agent-toolkit"
     },
+    "SAP-samples/sap-devs-cli": {
+      "repo": "SAP-samples/sap-devs-cli",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 31,
+      "lastChange": "2026-12-15T08:32:33Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "SAP Developer CLI - A Next Generation Developer Community Experience Built for the AI Age ",
+      "primaryLanguage": "Go",
+      "languages": {
+        "Go": 1280222,
+        "CSS": 205658,
+        "JavaScript": 31820,
+        "HTML": 18033,
+        "Vue": 7977,
+        "TypeScript": 6427,
+        "Ruby": 1310,
+        "PowerShell": 1307
+      },
+      "htmlUrl": "https://github.com/SAP-samples/sap-devs-cli"
+    },
     "SAP-samples/teched2025-CA261": {
       "repo": "SAP-samples/teched2025-CA261",
       "source": "api",
@@ -1513,6 +1653,44 @@
       "primaryLanguage": null,
       "languages": null,
       "htmlUrl": "https://github.com/SAP-samples/teched2025-CA261"
+    },
+    "SAP/aas-mcp-server": {
+      "repo": "SAP/aas-mcp-server",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 10,
+      "lastChange": "2026-12-14T20:50:16Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "An AAS MCP adapter that exposes configured Asset Administration Shell APIs as Model Context Protocol tools, enabling LLM agents to interact with any AAS-compliant backend.",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 705287,
+        "Shell": 23001,
+        "Dockerfile": 1704
+      },
+      "htmlUrl": "https://github.com/SAP/aas-mcp-server"
+    },
+    "SAP/ai-native-architecture-advisor": {
+      "repo": "SAP/ai-native-architecture-advisor",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 6,
+      "lastChange": "2026-12-03T13:51:31Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "Describe an SAP business problem and this Claude Code / Codex plugin helps you design an AI solution for it. It asks a few questions, then writes a clear plan: what to build, how the parts fit together, and which SAP services to use. Built on SAP's own North Star and AI Golden Path guidance.",
+      "primaryLanguage": "HTML",
+      "languages": {
+        "HTML": 641354,
+        "JavaScript": 81621,
+        "Shell": 2932
+      },
+      "htmlUrl": "https://github.com/SAP/ai-native-architecture-advisor"
     },
     "SAP/ai-skills-library": {
       "repo": "SAP/ai-skills-library",
