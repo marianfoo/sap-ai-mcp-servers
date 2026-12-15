@@ -101,14 +101,12 @@ Connect AI agents to ABAP systems, mostly through the ADT REST APIs — read, wr
 | aibap.mcp | [Hochfrequenz/aibap.mcp](https://github.com/Hochfrequenz/aibap.mcp) | Expose the SAP ABAP ADT REST API as an MCP server for on-prem ECC and S/4HANA, covering source editing, debugging, transports, ATC, and customizing/package export. | MIT | 12 | 2026-12-14 |
 | LISA – SAP Translation MCP Server | [ClementRingot/LISA](https://github.com/ClementRingot/LISA) | Read and translate ABAP object texts using the SAP XCO internationalization APIs. | MIT | 10 | 2026-12-14 |
 | ADAM – ABAP Debugger | [ClementRingot/ADAM](https://github.com/ClementRingot/ADAM) | Debug ABAP code through ADT by setting breakpoints, stepping through execution, and inspecting variables. | MIT | 9 | 2026-12-14 |
-| ABAPilot MCP Connector | [NicoHern/abapilot-mcp](https://github.com/NicoHern/abapilot-mcp) | Connect MCP clients to SAP ECC 6.0 and on-premise S/4HANA through the ABAPilot in-system backend without requiring ADT or SAP BTP. | MIT | 7 | 2026-11-23 |
 | mcp-abap-adt (workskong) | [workskong/mcp-abap-adt](https://github.com/workskong/mcp-abap-adt) | Lightweight ADT adapter for ABAP metadata and source. | MIT | 3 | 2026-07-29 |
 | ABAP ADT MCP Server (buettnerjulian) | [buettnerjulian/abap-adt-mcp](https://github.com/buettnerjulian/abap-adt-mcp) | ABAP ADT MCP with object, metadata and analysis tools. | MIT | 2 | 2025-08-11 |
 | ABAP MCP Server (chandrashekhar-mahajan) | [chandrashekhar-mahajan/abap-mcp-server](https://github.com/chandrashekhar-mahajan/abap-mcp-server) | ABAP ADT REST based MCP tooling for development operations. | MIT | 2 | 2026-03-05 |
 | ARC-1 LSP ABAP MCP Server | [arc-mcp/arc-1-lsp](https://github.com/arc-mcp/arc-1-lsp) | Expose SAP ABAP MCP tools by delegating ADT operations to SAP's headless adt-ls language server. | MIT | 2 | 2026-06-17 |
 | ABAPDocMCP | [SaurabhVC/ABAPDocMCP](https://github.com/SaurabhVC/ABAPDocMCP) | Generate WRICEF technical specs from transport content. | MIT | 1 | 2026-02-18 |
 | Erhan Keseli Eclipse MCP | [git.epod.dev/erhan/epod-adt-mcp-updatesite](https://git.epod.dev/erhan/epod-adt-mcp-updatesite) | Lets Claude or Codex use Eclipse ADT as an MCP server with SSO-based authentication. | **NO LICENSE FOUND** | - | - |
-| MCP ABAP (Validation + Metadata) | [fgalastri/MCP_ABAP](https://github.com/fgalastri/MCP_ABAP) | ABAP validation and metadata tool surface. | MIT | - | - |
 
 ## SAP Docs & Knowledge
 
@@ -165,11 +163,8 @@ MCP servers for SAP's data and analytics products: Datasphere, Business Data Clo
 | SAP Datasphere MCP (MarioDeFelipe) | [MarioDeFelipe/sap-datasphere-mcp](https://github.com/MarioDeFelipe/sap-datasphere-mcp) | Feature-rich Datasphere API interaction via MCP. | MIT | 54 | 2026-12-07 |
 | SAP Analytics Cloud MCP Server | [JumenEngels/sap_analytics_cloud_mcp](https://github.com/JumenEngels/sap_analytics_cloud_mcp) | Exposes SAP Analytics Cloud APIs as MCP tools. | MIT | 23 | 2026-03-02 |
 | SAC Workbench MCP | [RafaelSachsNL/sac-workbench-mcp](https://github.com/RafaelSachsNL/sac-workbench-mcp) | Build and edit SAP Analytics Cloud stories, charts, and planning models through public and undocumented tenant interfaces. | MIT | 12 | 2026-12-08 |
-| SAP Datasphere MCP (rahulsethi) | [rahulsethi/SAPDatasphereMCP](https://github.com/rahulsethi/SAPDatasphereMCP) | Datasphere read-only and analytics operations via MCP. | Apache-2.0 | 11 | 2026-07-01 |
 | Datasphere MCP with CLI | [DimiDR/MCP-Datasphere-InteractiveUser](https://github.com/DimiDR/MCP-Datasphere-InteractiveUser) | Query SAP Datasphere consumption data through OData and manage objects through the official Datasphere CLI. | MIT | 4 | 2026-12-13 |
-| SAP Business Data Cloud MCP | [rahulsethi/SAPBDCMCP](https://github.com/rahulsethi/SAPBDCMCP) | MCP tooling for SAP Business Data Cloud workflows. | Apache-2.0 | 4 | 2026-09-10 |
 | Analysis for Office MCP Server | [dnic-dev/afo-mcp](https://github.com/dnic-dev/afo-mcp) | Read, build, and update SAP Analysis for Office workbooks offline. | MIT | 3 | 2026-11-08 |
-| SAP Datasphere MCP Tools | [pmankineni/mcp-datasphere-tools](https://github.com/pmankineni/mcp-datasphere-tools) | Expose SAP Datasphere exploration, querying, modeling, administration, and audit workflows via MCP. | ISC | - | - |
 
 ## SAP GUI Automation
 
@@ -178,6 +173,7 @@ Automate SAP GUI for Windows through its scripting API or SAP GUI for HTML in a 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
 | MCP SAP GUI Server | [mario-andreschak/mcp-sap-gui](https://github.com/mario-andreschak/mcp-sap-gui) | Coordinate and input automation for SAP GUI. | MIT | 153 | 2026-11-27 |
+| SAP UI MCP | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server. | MIT | 85 | 2026-12-15 |
 | MCP SAP GUI (Scripting API) | [kts982/mcp-sap-gui](https://github.com/kts982/mcp-sap-gui) | Inspect screens, navigate, fill fields, work with tables and trees, and capture screenshots in SAP GUI for Windows. | MIT | 69 | 2026-12-12 |
 | sapgui.mcp | [Hochfrequenz/sapgui.mcp](https://github.com/Hochfrequenz/sapgui.mcp) | Control SAP GUI for Windows through its COM scripting API via FastMCP. | MIT | 28 | 2026-12-10 |
 | SAPient MCP | [toni-ramchandani/sapient-mcp](https://github.com/toni-ramchandani/sapient-mcp) | RoboSAPiens-based SAP GUI automation server. | **NO LICENSE FOUND** | 14 | 2026-02-24 |
@@ -190,6 +186,7 @@ Landscape operations and lifecycle management — query SAP Cloud ALM ITSM and S
 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
+| Cloud ALM by Didro | [DidroAI/cloud-alm-mcp-server](https://github.com/DidroAI/cloud-alm-mcp-server) | Look up SAP Cloud ALM requirements, test cases and defects, and preview proposed changes for approval. | MIT | 5 | 2026-12-13 |
 | SAP Cloud ALM ITSM MCP Server | [gregorwolf/cloud-alm-itsm-mcp](https://github.com/gregorwolf/cloud-alm-itsm-mcp) | Query installations within SAP Cloud ALM ITSM API with filtering and search. | **NO LICENSE FOUND** | 5 | 2026-03-19 |
 | SAP FocusedRun MCP | [derekvincent/mcp-sap-focusedrun](https://github.com/derekvincent/mcp-sap-focusedrun) | Expose SAP Focused Run LMDB API endpoints with search and filtering via MCP. | Apache-2.0 | 1 | 2026-07-21 |
 
@@ -199,9 +196,8 @@ MCP servers for SAP line-of-business applications and cross-cutting concerns —
 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
+| SAP Data MCP | [w1ccc/sap-data-mcp](https://github.com/w1ccc/sap-data-mcp) | Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers. | MIT | 207 | 2026-12-08 |
 | SAP SuccessFactors MCP Server | [aiadiguru2025/sf-mcp](https://github.com/aiadiguru2025/sf-mcp) | SuccessFactors HR operations via MCP tools. | MIT | 18 | 2026-07-04 |
-| SyntaAI SAP Security MCP Server | [SYNTAAI/sap-security-mcp](https://github.com/SYNTAAI/sap-security-mcp) | SAP security analysis and compliance auditing via MCP. 19 read-only tools for user access reviews, SoD violation checks, critical authorization detection, compliance reporting (SOX, GDPR, ISO 27001, NIST), RFC security analysis, password policy audits, and role/authorization review. | Apache-2.0 | 2 | 2026-08-21 |
-| SAP MCP Server (MarkWuRY168) | [MarkWuRY168/SAP_MCP](https://github.com/MarkWuRY168/SAP_MCP) | Publish configurable SAP system tools through MCP services and a web management interface. | **NO LICENSE FOUND** | - | - |
 
 # Community SAP AI Skills & Claude Plugins
 
@@ -211,6 +207,7 @@ Community-built AI skills, prompt packs, and Claude Code plugins for SAP develop
 | --- | --- | --- | --- | --- | ---: | --- |
 | SAP Skills for Claude Code | [secondsky/sap-skills](https://github.com/secondsky/sap-skills) | Large SAP skill set for Claude Code across CAP, Fiori, ABAP and BTP. | Skill + Claude Plugin | GPL-3.0 | 522 | 2026-12-09 |
 | ARC-1 SAP Skills & Claude Plugin | [arc-mcp/arc-1/skills](https://github.com/arc-mcp/arc-1/tree/main/skills) | ABAP development skills for coding agents — RAP service scaffolding, unit test generation, Clean Core audits, and legacy migration — also installable as a Claude Code plugin bundled with the ARC-1 MCP server. | Skill + Claude Plugin | MIT | 293 | 2026-12-14 |
+| SAP UI Automation skills and Claude plugin | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Set up SAP UI MCP, operate SAP GUI and Fiori screens, and write reusable TypeScript workflows. | Skill + Claude Plugin | MIT | 85 | 2026-12-15 |
 | SuperClaude for SAP | [babamba2/superclaude-for-sap](https://github.com/babamba2/superclaude-for-sap) | Claude Code plugin and skill set for SAP ABAP development across ECC, S/4HANA, and ABAP Cloud systems. | Skill + Claude Plugin | MIT | 85 | 2026-12-15 |
 | ABAP Skills for Claude Code | [matt1as/claude-abap-skills](https://github.com/matt1as/claude-abap-skills) | Provide opinionated ABAP Cloud rules and slash commands for Claude Code development. | Skill + Claude Plugin | Apache-2.0 | 36 | 2026-08-12 |
 | claude-sap-kit | [silvius1996/claude-sap-kit](https://github.com/silvius1996/claude-sap-kit) | Runs ABAP reports, previews NAST output as PDF, and edits SmartForms as XML through an ARC-1 extension. | Skill + Claude Plugin | MIT | 33 | 2026-12-04 |

@@ -4,6 +4,12 @@ This file lists **only newly added repositories** (or other catalog entries with
 
 Dates use the commit date from `git log` on `data/catalog.json`.
 
+## 2026-12-15
+
+- [`DidroAI/sap-ui-mcp`](https://github.com/DidroAI/sap-ui-mcp) — Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server. Includes agent skills and a Claude plugin.
+- [`w1ccc/sap-data-mcp`](https://github.com/w1ccc/sap-data-mcp) — Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers.
+- [`DidroAI/cloud-alm-mcp-server`](https://github.com/DidroAI/cloud-alm-mcp-server) — Look up SAP Cloud ALM requirements, test cases and defects, and preview proposed changes for approval.
+
 ## 2026-11-24
 
 - [`DimiDR/MCP-Datasphere-InteractiveUser`](https://github.com/DimiDR/MCP-Datasphere-InteractiveUser) — Query SAP Datasphere consumption data through OData and manage objects through the official Datasphere CLI.

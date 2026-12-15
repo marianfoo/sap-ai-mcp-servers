@@ -219,6 +219,8 @@ async function fetchLicenseFromApi(repo, apiToken) {
 function detectLicenseFromContent(text) {
   const t = text.toLowerCase();
 
+  // BSL files also name a future license, often Apache 2.0.
+  if (/^business source license 1\.1\b/.test(t.trimStart())) return 'BUSL-1.1';
   if (t.includes('apache license') && (t.includes('version 2') || t.includes('v2'))) return 'Apache-2.0';
   if (t.includes('mit license') || (t.includes('permission is hereby granted') && t.includes('without restriction'))) return 'MIT';
   if (t.includes('gnu general public license') && t.includes('version 3')) return 'GPL-3.0';
