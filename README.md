@@ -178,7 +178,7 @@ Automate SAP GUI for Windows through its scripting API or SAP GUI for HTML in a 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
 | MCP SAP GUI Server | [mario-andreschak/mcp-sap-gui](https://github.com/mario-andreschak/mcp-sap-gui) | Coordinate and input automation for SAP GUI. | MIT | 153 | 2026-11-27 |
-| MCP SAP GUI (Scripting API) | [kts982/mcp-sap-gui](https://github.com/kts982/mcp-sap-gui) | Full SAP GUI for Windows automation via Scripting API — 52 MCP tools for screen discovery, navigation, field I/O, table and tree operations, and screenshot capture. | MIT | 69 | 2026-12-12 |
+| MCP SAP GUI (Scripting API) | [kts982/mcp-sap-gui](https://github.com/kts982/mcp-sap-gui) | Inspect screens, navigate, fill fields, work with tables and trees, and capture screenshots in SAP GUI for Windows. | MIT | 69 | 2026-12-12 |
 | sapgui.mcp | [Hochfrequenz/sapgui.mcp](https://github.com/Hochfrequenz/sapgui.mcp) | Control SAP GUI for Windows through its COM scripting API via FastMCP. | MIT | 28 | 2026-12-10 |
 | SAPient MCP | [toni-ramchandani/sapient-mcp](https://github.com/toni-ramchandani/sapient-mcp) | RoboSAPiens-based SAP GUI automation server. | **NO LICENSE FOUND** | 14 | 2026-02-24 |
 | SAP Web GUI MCP | [Hochfrequenz/sapwebgui.mcp](https://github.com/Hochfrequenz/sapwebgui.mcp) | Automate SAP GUI for HTML in a Chromium browser using Playwright. | MIT | 2 | 2026-12-09 |
