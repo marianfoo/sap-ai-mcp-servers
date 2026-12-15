@@ -601,8 +601,8 @@
           "name": "MCP SAP GUI (Scripting API)",
           "addedAt": "2026-03-28",
           "repo": "kts982/mcp-sap-gui",
-          "purpose": "Lets an AI agent work in SAP GUI for Windows through the Scripting API: screen discovery, navigation, field input, tables, trees and screenshots.",
-          "notes": "Saves wait for the user's confirmation; a transaction policy, a read-only mode and profiles limit what the agent may do; an audit log can record every call. Needs Windows and SAP GUI Scripting enabled."
+          "purpose": "Inspect screens, navigate, fill fields, work with tables and trees, and capture screenshots in SAP GUI for Windows.",
+          "notes": "Requires SAP GUI Scripting. By default, agents can edit fields and saves require confirmation. Use --read-only to restrict changes. Scripted clients can preapprove saves with --client-approves save."
         },
         {
           "type": "Community SAP",
