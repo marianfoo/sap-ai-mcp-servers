@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T06:09:38.238Z",
+  "generatedAt": "2026-12-15T09:47:33.155Z",
   "sourceCatalog": "data/catalog.json",
-  "repoCount": 104,
+  "repoCount": 100,
   "tokenUsed": true,
   "repoMetadata": {
     "1nbuc/mcp-integration-suite": {
@@ -496,6 +496,51 @@
       },
       "htmlUrl": "https://github.com/derekvincent/mcp-sap-focusedrun"
     },
+    "DidroAI/cloud-alm-mcp-server": {
+      "repo": "DidroAI/cloud-alm-mcp-server",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 5,
+      "lastChange": "2026-12-13T14:52:37Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "MCP server for SAP Cloud ALM: ask about requirements, tests, defects and fit-gap in Claude, Codex, Cursor or VS Code. Every change waits for your approval.",
+      "primaryLanguage": "TypeScript",
+      "languages": {
+        "TypeScript": 928857,
+        "JavaScript": 71719,
+        "CSS": 3028,
+        "Shell": 1996,
+        "HTML": 1187
+      },
+      "htmlUrl": "https://github.com/DidroAI/cloud-alm-mcp-server"
+    },
+    "DidroAI/sap-ui-mcp": {
+      "repo": "DidroAI/sap-ui-mcp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 85,
+      "lastChange": "2026-12-15T08:06:12Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+      "primaryLanguage": "TypeScript",
+      "languages": {
+        "TypeScript": 8754098,
+        "JavaScript": 247786,
+        "PowerShell": 107852,
+        "CSS": 24786,
+        "Python": 15043,
+        "HTML": 11482,
+        "Dockerfile": 3514,
+        "Shell": 904
+      },
+      "htmlUrl": "https://github.com/DidroAI/sap-ui-mcp"
+    },
     "DimiDR/MCP-Datasphere-InteractiveUser": {
       "repo": "DimiDR/MCP-Datasphere-InteractiveUser",
       "source": "api",
@@ -588,21 +633,6 @@
         "TypeScript": 3004
       },
       "htmlUrl": "https://github.com/Emenowicz/sap-commerce-skill"
-    },
-    "fgalastri/MCP_ABAP": {
-      "repo": "fgalastri/MCP_ABAP",
-      "source": "api",
-      "exists": false,
-      "fork": null,
-      "parent": null,
-      "stars": null,
-      "lastChange": null,
-      "archived": null,
-      "license": "MIT",
-      "description": null,
-      "primaryLanguage": null,
-      "languages": null,
-      "htmlUrl": "https://github.com/fgalastri/MCP_ABAP"
     },
     "fr0ster/mcp-abap-adt": {
       "repo": "fr0ster/mcp-abap-adt",
@@ -1248,21 +1278,6 @@
       "languages": null,
       "htmlUrl": "https://github.com/MarioDeFelipe/sap-datasphere-plugin-for-claude-cowork"
     },
-    "MarkWuRY168/SAP_MCP": {
-      "repo": "MarkWuRY168/SAP_MCP",
-      "source": "api",
-      "exists": false,
-      "fork": null,
-      "parent": null,
-      "stars": null,
-      "lastChange": null,
-      "archived": null,
-      "license": null,
-      "description": null,
-      "primaryLanguage": null,
-      "languages": null,
-      "htmlUrl": "https://github.com/MarkWuRY168/SAP_MCP"
-    },
     "matt1as/claude-abap-skills": {
       "repo": "matt1as/claude-abap-skills",
       "source": "api",
@@ -1347,24 +1362,6 @@
       },
       "htmlUrl": "https://github.com/nickels/sap-btp-docs-mcp"
     },
-    "NicoHern/abapilot-mcp": {
-      "repo": "NicoHern/abapilot-mcp",
-      "source": "api",
-      "exists": true,
-      "fork": false,
-      "parent": null,
-      "stars": 7,
-      "lastChange": "2026-11-23T18:14:32Z",
-      "archived": false,
-      "license": "MIT",
-      "description": "MCP connector for AI-assisted ABAP development on SAP ECC and on-premise S/4HANA. Requires a licensed ABAPilot backend.",
-      "primaryLanguage": "JavaScript",
-      "languages": {
-        "JavaScript": 68942,
-        "Dockerfile": 264
-      },
-      "htmlUrl": "https://github.com/NicoHern/abapilot-mcp"
-    },
     "oisee/odata_mcp": {
       "repo": "oisee/odata_mcp",
       "source": "api",
@@ -1426,21 +1423,6 @@
       },
       "htmlUrl": "https://github.com/oisee/vibing-steampunk"
     },
-    "pmankineni/mcp-datasphere-tools": {
-      "repo": "pmankineni/mcp-datasphere-tools",
-      "source": "api",
-      "exists": false,
-      "fork": null,
-      "parent": null,
-      "stars": null,
-      "lastChange": null,
-      "archived": null,
-      "license": "ISC",
-      "description": null,
-      "primaryLanguage": null,
-      "languages": null,
-      "htmlUrl": "https://github.com/pmankineni/mcp-datasphere-tools"
-    },
     "RafaelSachsNL/sac-workbench-mcp": {
       "repo": "RafaelSachsNL/sac-workbench-mcp",
       "source": "api",
@@ -1460,43 +1442,6 @@
         "Shell": 1094
       },
       "htmlUrl": "https://github.com/RafaelSachsNL/sac-workbench-mcp"
-    },
-    "rahulsethi/SAPBDCMCP": {
-      "repo": "rahulsethi/SAPBDCMCP",
-      "source": "api",
-      "exists": true,
-      "fork": false,
-      "parent": null,
-      "stars": 4,
-      "lastChange": "2026-09-10T12:26:52Z",
-      "archived": false,
-      "license": "Apache-2.0",
-      "description": "MCP Server for SAP Business Data Cloud",
-      "primaryLanguage": "Python",
-      "languages": {
-        "Python": 240413,
-        "JavaScript": 2013
-      },
-      "htmlUrl": "https://github.com/rahulsethi/SAPBDCMCP"
-    },
-    "rahulsethi/SAPDatasphereMCP": {
-      "repo": "rahulsethi/SAPDatasphereMCP",
-      "source": "api",
-      "exists": true,
-      "fork": false,
-      "parent": null,
-      "stars": 11,
-      "lastChange": "2026-07-01T15:56:35Z",
-      "archived": false,
-      "license": "Apache-2.0",
-      "description": "MCP Server for SAP Datasphere",
-      "primaryLanguage": "Python",
-      "languages": {
-        "Python": 206921,
-        "JavaScript": 3728,
-        "PowerShell": 2511
-      },
-      "htmlUrl": "https://github.com/rahulsethi/SAPDatasphereMCP"
     },
     "romankorim/sap-mcp-server": {
       "repo": "romankorim/sap-mcp-server",
@@ -1773,23 +1718,6 @@
       },
       "htmlUrl": "https://github.com/silvius1996/claude-sap-kit"
     },
-    "SYNTAAI/sap-security-mcp": {
-      "repo": "SYNTAAI/sap-security-mcp",
-      "source": "api",
-      "exists": true,
-      "fork": false,
-      "parent": null,
-      "stars": 2,
-      "lastChange": "2026-08-21T08:35:55Z",
-      "archived": false,
-      "license": "Apache-2.0",
-      "description": "sap-security-mcp",
-      "primaryLanguage": "Python",
-      "languages": {
-        "Python": 90062
-      },
-      "htmlUrl": "https://github.com/SYNTAAI/sap-security-mcp"
-    },
     "toni-ramchandani/sapient-mcp": {
       "repo": "toni-ramchandani/sapient-mcp",
       "source": "api",
@@ -1904,6 +1832,24 @@
         "Dockerfile": 696
       },
       "htmlUrl": "https://github.com/vadimklimov/cpi-mcp-server"
+    },
+    "w1ccc/sap-data-mcp": {
+      "repo": "w1ccc/sap-data-mcp",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 207,
+      "lastChange": "2026-12-08T05:59:39Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local.",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 511548,
+        "PowerShell": 440
+      },
+      "htmlUrl": "https://github.com/w1ccc/sap-data-mcp"
     },
     "weiserman/rap-skills": {
       "repo": "weiserman/rap-skills",

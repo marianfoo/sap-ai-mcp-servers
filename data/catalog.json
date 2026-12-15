@@ -203,14 +203,6 @@
         },
         {
           "type": "Community SAP",
-          "name": "MCP ABAP (Validation + Metadata)",
-          "addedAt": "2026-03-05",
-          "repo": "fgalastri/MCP_ABAP",
-          "purpose": "ABAP validation and metadata tool surface.",
-          "notes": "Community implementation."
-        },
-        {
-          "type": "Community SAP",
           "name": "ABAPDocMCP",
           "addedAt": "2026-03-05",
           "repo": "SaurabhVC/ABAPDocMCP",
@@ -249,14 +241,6 @@
           "linkLabel": "git.epod.dev/erhan/epod-adt-mcp-updatesite",
           "purpose": "Lets Claude or Codex use Eclipse ADT as an MCP server with SSO-based authentication.",
           "notes": "Hosted on a non-GitHub git server (git.epod.dev). Metadata (license, stars, last change) is not auto-fetched; submitter confirmed an open-source license on submission."
-        },
-        {
-          "type": "Community SAP",
-          "name": "ABAPilot MCP Connector",
-          "addedAt": "2026-08-28",
-          "repo": "NicoHern/abapilot-mcp",
-          "purpose": "Connect MCP clients to SAP ECC 6.0 and on-premise S/4HANA through the ABAPilot in-system backend without requiring ADT or SAP BTP.",
-          "notes": "MIT-licensed stdio connector exposing 49 tools across business data, Data Dictionary, ABAP source, operations and audit, each mapping to one endpoint of the in-system dispatcher; exposure is gated by a per-endpoint registry inside SAP and a client-side ABAPILOT_TOOLS allowlist. Requires the commercial ABAPilot ABAP backend installed in SAP."
         },
         {
           "type": "Community SAP",
@@ -495,30 +479,6 @@
         },
         {
           "type": "Community SAP",
-          "name": "SAP Datasphere MCP Tools",
-          "addedAt": "2026-05-12",
-          "repo": "pmankineni/mcp-datasphere-tools",
-          "purpose": "Expose SAP Datasphere exploration, querying, modeling, administration, and audit workflows via MCP.",
-          "notes": "TypeScript implementation with 49 tools, mock data mode, OAuth client credentials, and handler-based architecture."
-        },
-        {
-          "type": "Community SAP",
-          "name": "SAP Datasphere MCP (rahulsethi)",
-          "addedAt": "2026-03-05",
-          "repo": "rahulsethi/SAPDatasphereMCP",
-          "purpose": "Datasphere read-only and analytics operations via MCP.",
-          "notes": "Alternative community implementation."
-        },
-        {
-          "type": "Community SAP",
-          "name": "SAP Business Data Cloud MCP",
-          "addedAt": "2026-03-05",
-          "repo": "rahulsethi/SAPBDCMCP",
-          "purpose": "MCP tooling for SAP Business Data Cloud workflows.",
-          "notes": "Read-only and contract-first focus in current scope."
-        },
-        {
-          "type": "Community SAP",
           "name": "HANA MCP Server",
           "addedAt": "2026-03-05",
           "repo": "HatriGt/hana-mcp-server",
@@ -619,6 +579,14 @@
           "repo": "Hochfrequenz/sapwebgui.mcp",
           "purpose": "Automate SAP GUI for HTML in a Chromium browser using Playwright.",
           "notes": "Requires access to an SAP system with Web GUI enabled."
+        },
+        {
+          "type": "Community SAP",
+          "name": "SAP UI MCP",
+          "addedAt": "2026-12-15",
+          "repo": "DidroAI/sap-ui-mcp",
+          "purpose": "Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server.",
+          "notes": "Requires SAP GUI Scripting on Windows or Chrome for browser sessions. Writes are enabled by default. SAP_WRITE=off blocks actions classified as commits."
         }
       ],
       "description": "Automate SAP GUI for Windows through its scripting API or SAP GUI for HTML in a browser."
@@ -642,6 +610,14 @@
           "repo": "derekvincent/mcp-sap-focusedrun",
           "purpose": "Expose SAP Focused Run LMDB API endpoints with search and filtering via MCP.",
           "notes": "FastMCP Python server for Focused Run hosts, systems, databases, cloud tenants, technical instances, ABAP clients, software components, and product versions."
+        },
+        {
+          "type": "Community SAP",
+          "name": "Cloud ALM by Didro",
+          "addedAt": "2026-12-15",
+          "repo": "DidroAI/cloud-alm-mcp-server",
+          "purpose": "Look up SAP Cloud ALM requirements, test cases and defects, and preview proposed changes for approval.",
+          "notes": "Live access requires a Cloud ALM service key. With write scopes, users can approve changes including updates and deletions."
         }
       ],
       "description": "Landscape operations and lifecycle management — query SAP Cloud ALM ITSM and SAP Focused Run system data from AI agents."
@@ -652,14 +628,6 @@
       "entries": [
         {
           "type": "Community SAP",
-          "name": "SyntaAI SAP Security MCP Server",
-          "addedAt": "2026-03-11",
-          "repo": "SYNTAAI/sap-security-mcp",
-          "purpose": "SAP security analysis and compliance auditing via MCP. 19 read-only tools for user access reviews, SoD violation checks, critical authorization detection, compliance reporting (SOX, GDPR, ISO 27001, NIST), RFC security analysis, password policy audits, and role/authorization review.",
-          "notes": "First SAP security-focused MCP server. OAuth 2.0 with PKCE. Connects to SAP via OData APIs. Live server at https://mcp.syntaai.com/mcp."
-        },
-        {
-          "type": "Community SAP",
           "name": "SAP SuccessFactors MCP Server",
           "addedAt": "2026-03-05",
           "repo": "aiadiguru2025/sf-mcp",
@@ -668,11 +636,11 @@
         },
         {
           "type": "Community SAP",
-          "name": "SAP MCP Server (MarkWuRY168)",
-          "addedAt": "2026-05-12",
-          "repo": "MarkWuRY168/SAP_MCP",
-          "purpose": "Publish configurable SAP system tools through MCP services and a web management interface.",
-          "notes": "Python/FastAPI implementation with tool discovery, execution, service status, logging, and SAP connection configuration."
+          "name": "SAP Data MCP",
+          "addedAt": "2026-12-15",
+          "repo": "w1ccc/sap-data-mcp",
+          "purpose": "Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers.",
+          "notes": "Local Python servers for read access. Requires SAP credentials and permissions. The RFC server also requires PyRFC and the SAP NetWeaver RFC SDK."
         }
       ],
       "description": "MCP servers for SAP line-of-business applications and cross-cutting concerns — security and compliance auditing, SuccessFactors HR, and general-purpose SAP system access."
@@ -1106,6 +1074,18 @@
         "skill",
         "claude-plugin"
       ]
+    },
+    {
+      "type": "Community SAP",
+      "name": "SAP UI Automation skills and Claude plugin",
+      "addedAt": "2026-12-15",
+      "repo": "DidroAI/sap-ui-mcp",
+      "packages": [
+        "skill",
+        "claude-plugin"
+      ],
+      "purpose": "Set up SAP UI MCP, operate SAP GUI and Fiori screens, and write reusable TypeScript workflows.",
+      "notes": "Includes setup, command-line, screen interaction and workflow skills. Live use requires a connected SAP session."
     }
   ]
 }
