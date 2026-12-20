@@ -10,7 +10,7 @@ Comprehensive list of SAP-related MCP servers, SAP AI development skills, and Cl
 **New repositories:** [CHANGELOG.md](CHANGELOG.md) — dates when entries were added to this list.
 
 > [!IMPORTANT]
-> Last generated: **2026-12-19**
+> Last generated: **2026-12-20**
 >
 > Scope:
 > - Community projects must publish the code or content behind their main capability under an open-source license. Any public Git host is welcome.
@@ -55,9 +55,9 @@ Explore MCP servers and samples published by SAP for application development, HA
 | SAP HANA CLI MCP Server | [SAP-samples/hana-developer-cli-tool-example/mcp-server](https://github.com/SAP-samples/hana-developer-cli-tool-example/tree/main/mcp-server) | Inspect SAP HANA schemas, run queries and import or export data through the HANA CLI. | Apache-2.0 | 117 | 2026-12-09 |
 | UI5 MCP Server | [UI5/mcp-server](https://github.com/UI5/mcp-server) | UI5-aware development support for OpenUI5 and SAPUI5. | Apache-2.0 | 109 | 2026-12-15 |
 | SAP MDK MCP Server | [SAP/mdk-mcp-server](https://github.com/SAP/mdk-mcp-server) | AI-assisted SAP Mobile Development Kit workflows. | Apache-2.0 | 39 | 2026-12-18 |
-| SAP Developer CLI MCP Server | [SAP-samples/sap-devs-cli/docs/mcp-server.md](https://github.com/SAP-samples/sap-devs-cli/blob/main/docs/mcp-server.md) | Search SAP tutorials and learning journeys, check local development tools and inspect Cloud Foundry and BTP targets. | Apache-2.0 | 31 | 2026-12-18 |
+| SAP Developer CLI MCP Server | [SAP-samples/sap-devs-cli/docs/mcp-server.md](https://github.com/SAP-samples/sap-devs-cli/blob/main/docs/mcp-server.md) | Search SAP tutorials and learning journeys, check local development tools and inspect Cloud Foundry and BTP targets. | Apache-2.0 | 31 | 2026-12-19 |
 | UI5 Web Components MCP Server | [UI5/webcomponents-mcp-server](https://github.com/UI5/webcomponents-mcp-server) | AI-assisted development with UI5 Web Components (component API, guidelines, docs). | Apache-2.0 | 20 | 2026-08-31 |
-| SAP Asset Administration Shell (AAS) MCP Server | [SAP/aas-mcp-server](https://github.com/SAP/aas-mcp-server) | Query industrial asset data and submodels from an Asset Administration Shell (AAS) backend. | Apache-2.0 | 10 | 2026-12-18 |
+| SAP Asset Administration Shell (AAS) MCP Server | [SAP/aas-mcp-server](https://github.com/SAP/aas-mcp-server) | Query industrial asset data and submodels from an Asset Administration Shell (AAS) backend. | Apache-2.0 | 10 | 2026-12-19 |
 | ADT MCP Server | [SAP Help Portal](https://help.sap.com/docs/abap-cloud/abap-development-tools-for-visual-studio-code/enabling-adt-mcp-server?locale=en-US) | Enables MCP clients to access ADT capabilities from ABAP Development Tools for Visual Studio Code. | **NO LICENSE FOUND** | - | - |
 | MCP Server for SAP BTP Administration | [SAP Help Portal](https://help.sap.com/docs/btp/sap-business-technology-platform/account-administration-using-mcp-servers?locale=en-US&version=Cloud) | Manage SAP BTP accounts, security, services, and connectivity through natural-language requests from compatible AI assistants. | **NO LICENSE FOUND** | - | - |
 | SAP LeanIX MCP Server | [help.sap.com/leanix-mcp-server](https://help.sap.com/docs/leanix/ea/mcp-server) | Hosted MCP server that connects AI agents to SAP LeanIX enterprise architecture data — inventory, automations, calculations, and custom reports. | **NO LICENSE FOUND** | - | - |
@@ -68,7 +68,7 @@ AI skills and Claude Code plugins maintained by SAP. The **Packages** column sho
 
 | Name | Repository | Purpose | Packages | License | Stars | Last Change |
 | --- | --- | --- | --- | --- | ---: | --- |
-| UI5 Web Components Agent Skills | [UI5/webcomponents](https://github.com/UI5/webcomponents) | Agent skills shipped with the UI5 Web Components library covering accessibility (ARIA, keyboard, screen readers) and styling (CSS shadow parts, custom states, and variables). | Skill | Apache-2.0 | 1,805 | 2026-12-19 |
+| UI5 Web Components Agent Skills | [UI5/webcomponents](https://github.com/UI5/webcomponents) | Agent skills shipped with the UI5 Web Components library covering accessibility (ARIA, keyboard, screen readers) and styling (CSS shadow parts, custom states, and variables). | Skill | Apache-2.0 | 1,805 | 2026-12-20 |
 | SAP AI Skills Library | [SAP/ai-skills-library](https://github.com/SAP/ai-skills-library) | SAP-maintained library of AI skills for digital assistants — discover, search, filter, and install via a skills CLI. | Skill | Apache-2.0 | 167 | 2026-12-17 |
 | UI5 Plugins for Coding Agents | [UI5/plugins-coding-agents](https://github.com/UI5/plugins-coding-agents) | Provide UI5-specific plugins for coding agents — project creation, UI5 error fixing, and framework guidance. | Claude Plugin | Apache-2.0 | 49 | 2026-12-18 |
 | SAP Joule A2A Agent Toolkit Skills | [SAP-samples/joule-a2a-agent-toolkit](https://github.com/SAP-archive/joule-a2a-agent-toolkit) | Skills for the SAP BTP, Cloud Foundry, and Joule command-line tools and for building and deploying custom Joule A2A (agent-to-agent) agents on SAP BTP. | Skill | Apache-2.0 | 43 | 2026-04-21 |
@@ -91,7 +91,7 @@ Connect AI agents to ABAP systems, mostly through the ADT REST APIs — read, wr
 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
-| Vibing Steampunk | [oisee/vibing-steampunk](https://github.com/oisee/vibing-steampunk) | ADT-to-MCP bridge for ABAP and AMDP workflows. | MIT | 555 | 2026-12-16 |
+| Vibing Steampunk | [oisee/vibing-steampunk](https://github.com/oisee/vibing-steampunk) | ADT-to-MCP bridge for ABAP and AMDP workflows. | MIT | 556 | 2026-12-16 |
 | ABAP FS MCP Server for VS Code | [marcellourbani/vscode_abap_remote_fs/docs/mcp-server.md](https://github.com/marcellourbani/vscode_abap_remote_fs/blob/master/docs/mcp-server.md) | Use the ABAP FS connection in VS Code to search and edit ABAP code, run unit tests and inspect dumps. | MIT | 414 | 2026-12-18 |
 | ARC-1 SAP ADT MCP Server | [arc-mcp/arc-1](https://github.com/arc-mcp/arc-1) | Secure-by-default, enterprise-ready SAP ABAP MCP server for developer IDEs, Microsoft Copilot, and any MCP client via BTP OAuth and the ADT REST API. | MIT | 299 | 2026-12-17 |
 | MCP ABAP (abap-adt-api wrapper) | [mario-andreschak/mcp-abap-abap-adt-api](https://github.com/mario-andreschak/mcp-abap-abap-adt-api) | ABAP operations through wrapped ADT API layer. | MIT | 223 | 2026-09-16 |
@@ -147,7 +147,7 @@ Bridges that expose SAP OData, Gateway, and SAP Graph services as MCP tools. Thi
 | BTP MCP Server | [lemaiwo/btp-mcp-server](https://github.com/lemaiwo/btp-mcp-server) | BTP Core Services (accounts, entitlements, provisioning) as MCP tools. | MIT | 7 | 2026-08-12 |
 | SAP Graph API Sandbox MCP | [CostingGeek/sap-mcp](https://github.com/CostingGeek/sap-mcp) | MCP wrapper for SAP Graph sandbox scenarios. | MIT | 6 | 2025-04-28 |
 | sap-mcp-server (OData + RFC/BAPI) | [romankorim/sap-mcp-server](https://github.com/romankorim/sap-mcp-server) | Reads SAP ECC and S/4HANA data through OData and an open-rfc bridge. | MIT | 6 | 2026-10-24 |
-| sap-mail-agent | [schaeberleerwin-bit/sap-mail-agent](https://github.com/schaeberleerwin-bit/sap-mail-agent) | Look up open sales orders, delivery status, and products, and create sales orders through SAP Gateway OData. | MIT | 0 | 2026-12-05 |
+| sap-mail-agent | [schaeberleerwin-bit/sap-mail-agent](https://github.com/schaeberleerwin-bit/sap-mail-agent) | Look up open sales orders, delivery status, and products, and create sales orders through SAP Gateway OData. | MIT | 0 | 2026-12-19 |
 
 ## SAP Integration (CPI / PI)
 
@@ -183,8 +183,8 @@ Automate SAP GUI for Windows, SAP GUI for Java on Linux, SAP GUI for HTML and Fi
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
 | MCP SAP GUI Server | [mario-andreschak/mcp-sap-gui](https://github.com/mario-andreschak/mcp-sap-gui) | Coordinate and input automation for SAP GUI. | MIT | 153 | 2026-11-27 |
-| SAP UI MCP | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server. | MIT | 96 | 2026-12-18 |
-| MCP SAP GUI (Scripting API) | [kts982/mcp-sap-gui](https://github.com/kts982/mcp-sap-gui) | Inspect screens, navigate, fill fields, work with tables and trees, and capture screenshots in SAP GUI for Windows. | MIT | 70 | 2026-12-18 |
+| SAP UI MCP | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Inspect and operate SAP GUI for Windows, SAP GUI for HTML and Fiori screens from one MCP server. | MIT | 99 | 2026-12-20 |
+| MCP SAP GUI (Scripting API) | [kts982/mcp-sap-gui](https://github.com/kts982/mcp-sap-gui) | Inspect screens, navigate, fill fields, work with tables and trees, and capture screenshots in SAP GUI for Windows. | MIT | 70 | 2026-12-19 |
 | sapgui.mcp | [Hochfrequenz/sapgui.mcp](https://github.com/Hochfrequenz/sapgui.mcp) | Control SAP GUI for Windows through its COM scripting API via FastMCP. | MIT | 29 | 2026-12-17 |
 | SAPient MCP | [toni-ramchandani/sapient-mcp](https://github.com/toni-ramchandani/sapient-mcp) | RoboSAPiens-based SAP GUI automation server. | **NO LICENSE FOUND** | 14 | 2026-02-24 |
 | SAP GUI for Java MCP Server (experimental) | [christianguenter2/sapgui-java-mcp](https://github.com/christianguenter2/sapgui-java-mcp) | Inspect and operate SAP GUI for Java screens on Linux through a local scripting bridge. | MIT | 3 | 2026-11-30 |
@@ -207,7 +207,7 @@ MCP servers for SAP line-of-business applications and cross-cutting concerns —
 
 | Name | Repository | Purpose | License | Stars | Last Change |
 | --- | --- | --- | --- | ---: | --- |
-| SAP Data MCP | [w1ccc/sap-data-mcp](https://github.com/w1ccc/sap-data-mcp) | Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers. | MIT | 208 | 2026-12-17 |
+| SAP Data MCP | [w1ccc/sap-data-mcp](https://github.com/w1ccc/sap-data-mcp) | Query SAP business data through separate RFC/BAPI, private OData and S/4HANA Cloud public API servers. | MIT | 209 | 2026-12-17 |
 | SAP SuccessFactors MCP Server | [aiadiguru2025/sf-mcp](https://github.com/aiadiguru2025/sf-mcp) | SuccessFactors HR operations via MCP tools. | MIT | 19 | 2026-07-04 |
 
 # Community SAP AI Skills & Claude Plugins
@@ -218,7 +218,7 @@ Community-built AI skills, prompt packs, and Claude Code plugins for SAP develop
 | --- | --- | --- | --- | --- | ---: | --- |
 | SAP Skills for Claude Code | [secondsky/sap-skills](https://github.com/secondsky/sap-skills) | Large SAP skill set for Claude Code across CAP, Fiori, ABAP and BTP. | Skill + Claude Plugin | GPL-3.0 | 530 | 2026-12-09 |
 | ARC-1 SAP Skills & Claude Plugin | [arc-mcp/arc-1/skills](https://github.com/arc-mcp/arc-1/tree/main/skills) | ABAP development skills for coding agents — RAP service scaffolding, unit test generation, Clean Core audits, and legacy migration — also installable as a Claude Code plugin bundled with the ARC-1 MCP server. | Skill + Claude Plugin | MIT | 299 | 2026-12-17 |
-| SAP UI Automation skills and Claude plugin | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Set up SAP UI MCP, operate SAP GUI and Fiori screens, and write reusable TypeScript workflows. | Skill + Claude Plugin | MIT | 96 | 2026-12-18 |
+| SAP UI Automation skills and Claude plugin | [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp) | Set up SAP UI MCP, operate SAP GUI and Fiori screens, and write reusable TypeScript workflows. | Skill + Claude Plugin | MIT | 99 | 2026-12-20 |
 | SuperClaude for SAP | [babamba2/superclaude-for-sap](https://github.com/babamba2/superclaude-for-sap) | Claude Code plugin and skill set for SAP ABAP development across ECC, S/4HANA, and ABAP Cloud systems. | Skill + Claude Plugin | MIT | 85 | 2026-12-18 |
 | ABAP Skills for Claude Code | [matt1as/claude-abap-skills](https://github.com/matt1as/claude-abap-skills) | Provide opinionated ABAP Cloud rules and slash commands for Claude Code development. | Skill + Claude Plugin | Apache-2.0 | 36 | 2026-08-12 |
 | claude-sap-kit | [silvius1996/claude-sap-kit](https://github.com/silvius1996/claude-sap-kit) | Runs ABAP reports, previews NAST output as PDF, and edits SmartForms as XML through an ARC-1 extension. | Skill + Claude Plugin | MIT | 35 | 2026-12-04 |
