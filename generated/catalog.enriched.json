@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T06:10:29.314Z",
+  "generatedAt": "2026-12-21T12:16:22.288Z",
   "sourceCatalog": "data/catalog.json",
-  "repoCount": 109,
+  "repoCount": 110,
   "tokenUsed": true,
   "repoMetadata": {
     "1nbuc/mcp-integration-suite": {
@@ -966,6 +966,23 @@
       "primaryLanguage": null,
       "languages": null,
       "htmlUrl": "https://github.com/jfilak/sapcli-claude-plugin"
+    },
+    "jinya-tonai/sap-calcview-to-dbt": {
+      "repo": "jinya-tonai/sap-calcview-to-dbt",
+      "source": "api",
+      "exists": true,
+      "fork": false,
+      "parent": null,
+      "stars": 0,
+      "lastChange": "2026-12-19T16:05:17Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "Convert SAP HANA graphical calculation views (.hdbcalculationview XML) into Snowflake SQL and dbt projects. Local, deterministic Claude Code skill for SAP BW/HANA → Snowflake migration: full inventory, column lineage, no XML upload.",
+      "primaryLanguage": "Python",
+      "languages": {
+        "Python": 102281
+      },
+      "htmlUrl": "https://github.com/jinya-tonai/sap-calcview-to-dbt"
     },
     "JumenEngels/sap_analytics_cloud_mcp": {
       "repo": "JumenEngels/sap_analytics_cloud_mcp",

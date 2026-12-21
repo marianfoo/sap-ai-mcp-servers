@@ -1216,6 +1216,18 @@
       ],
       "purpose": "Compare SAP architecture options for a business use case and generate a solution brief and visual report.",
       "notes": "Includes reference data and design guidance. Review the proposed architecture and verify service availability before implementation."
+    },
+    {
+      "type": "Community SAP",
+      "name": "sap-calcview-to-dbt",
+      "addedAt": "2026-12-21",
+      "repo": "jinya-tonai/sap-calcview-to-dbt",
+      "packages": [
+        "skill",
+        "claude-plugin"
+      ],
+      "purpose": "Trace column lineage and generate Snowflake SQL and a dbt project from SAP HANA graphical calculation views exported as XML.",
+      "notes": "Requires Python 3.10+. Writes files locally without a live SAP connection. Review flagged logic such as currency conversions manually."
     }
   ]
 }

@@ -4,6 +4,10 @@ This file lists **only newly added repositories** (or other catalog entries with
 
 Dates use the commit date from `git log` on `data/catalog.json`.
 
+## 2026-12-21
+
+- [`jinya-tonai/sap-calcview-to-dbt`](https://github.com/jinya-tonai/sap-calcview-to-dbt) — Trace column lineage and generate Snowflake SQL and a dbt project from SAP HANA graphical calculation views exported as XML.
+
 ## 2026-12-15
 
 - [`marianfoo/sap-mcp-servers/packages/notes`](https://github.com/marianfoo/sap-mcp-servers/tree/main/packages/notes) — Move the SAP Notes entry to its maintained package in the SAP MCP Servers repository.

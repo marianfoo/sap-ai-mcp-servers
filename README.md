@@ -233,6 +233,7 @@ Community-built AI skills, prompt packs, and Claude Code plugins for SAP develop
 | SAP Basis Operations Skills | [adam0thman/sap-basis-ops](https://github.com/adam0thman/sap-basis-ops) | Provide source-cited runbook skills for SAP Basis and technical operations across system lifecycle, provisioning, transports, kernel and security patching, troubleshooting, backup and recovery, database HA/DR, networking edge components, CLI tooling, and SAP support cases. | Skill + Claude Plugin | MIT | 1 | 2026-11-03 |
 | SAP Claude Skills | [KEIDAI-TechTime/sap-claude-skills](https://github.com/KEIDAI-TechTime/sap-claude-skills) | SAP add-on development skill bundles for Claude workflows. | Skill | **NO LICENSE FOUND** | 1 | 2026-03-03 |
 | ABAP for Agents Lite | [abapforagents/abap-for-agents-lite](https://github.com/abapforagents/abap-for-agents-lite) | Guide AI coding agents on release-specific ABAP syntax and review ABAP code for Clean ABAP and clean core. | Skill + Claude Plugin | MIT | 0 | 2026-12-02 |
+| sap-calcview-to-dbt | [jinya-tonai/sap-calcview-to-dbt](https://github.com/jinya-tonai/sap-calcview-to-dbt) | Trace column lineage and generate Snowflake SQL and a dbt project from SAP HANA graphical calculation views exported as XML. | Skill + Claude Plugin | MIT | 0 | 2026-12-19 |
 
 # Libraries, SDKs & Adjacent Tools
 
